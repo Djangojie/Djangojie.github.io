@@ -1,43 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 797" role="img" aria-labelledby="title desc">
-<title id="title">PPT 相关仓库 · 累计 Star</title><desc id="desc">2026-12-01 / 精选样本；不是效果排名。hugohe3/ppt-master: 81,453 Stars；slidevjs/slidev: 49,684 Stars；iOfficeAI/OfficeCLI: 33,700 Stars；alchaincyf/huashu-design: 31,317 Stars；op7418/guizang-ppt-skill: 30,674 Stars；genspark-ai/genoffice: 13,191 Stars；presenton/presenton: 12,101 Stars；pipipi-pikachu/PPTist: 9,523 Stars；icip-cas/PPTAgent: 5,288 Stars</desc>
+<title id="title">PPT 相关仓库 · 累计 Star</title><desc id="desc">2026-12-02 / 精选样本；不是效果排名。hugohe3/ppt-master: 81,785 Stars；slidevjs/slidev: 49,708 Stars；iOfficeAI/OfficeCLI: 33,718 Stars；alchaincyf/huashu-design: 31,426 Stars；op7418/guizang-ppt-skill: 30,731 Stars；genspark-ai/genoffice: 13,241 Stars；presenton/presenton: 12,114 Stars；pipipi-pikachu/PPTist: 9,528 Stars；icip-cas/PPTAgent: 5,293 Stars</desc>
 <rect width="100%" height="100%" rx="20" fill="#f5f3ed"/>
 <g font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif" fill="#152d35">
 <text x="28" y="42" font-size="25" font-weight="700">PPT 相关仓库 · 累计 Star</text>
-<text x="28" y="72" font-size="15" fill="#52676d">2026-12-01 / 精选样本；不是效果排名</text>
+<text x="28" y="72" font-size="15" fill="#52676d">2026-12-02 / 精选样本；不是效果排名</text>
 <text x="28" y="145" font-size="16">01  hugohe3/ppt-master</text>
 <rect x="395" y="125" width="460" height="30" rx="5" fill="#e0e5df"/>
 <rect x="395" y="125" width="460.0" height="30" rx="5" fill="#1c6970"/>
-<text x="875" y="146" font-size="17">81,453</text>
+<text x="875" y="146" font-size="17">81,785</text>
 <text x="28" y="215" font-size="16">02  slidevjs/slidev</text>
 <rect x="395" y="195" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="195" width="280.6" height="30" rx="5" fill="#40858a"/>
-<text x="875" y="216" font-size="17">49,684</text>
+<rect x="395" y="195" width="279.6" height="30" rx="5" fill="#40858a"/>
+<text x="875" y="216" font-size="17">49,708</text>
 <text x="28" y="285" font-size="16">03  iOfficeAI/OfficeCLI</text>
 <rect x="395" y="265" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="265" width="190.3" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="286" font-size="17">33,700</text>
+<rect x="395" y="265" width="189.6" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="286" font-size="17">33,718</text>
 <text x="28" y="355" font-size="16">04  alchaincyf/huashu-design</text>
 <rect x="395" y="335" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="335" width="176.9" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="356" font-size="17">31,317</text>
+<rect x="395" y="335" width="176.8" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="356" font-size="17">31,426</text>
 <text x="28" y="425" font-size="16">05  op7418/guizang-ppt-skill</text>
 <rect x="395" y="405" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="405" width="173.2" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="426" font-size="17">30,674</text>
+<rect x="395" y="405" width="172.8" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="426" font-size="17">30,731</text>
 <text x="28" y="495" font-size="16">06  genspark-ai/genoffice</text>
 <rect x="395" y="475" width="460" height="30" rx="5" fill="#e0e5df"/>
 <rect x="395" y="475" width="74.5" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="496" font-size="17">13,191</text>
+<text x="875" y="496" font-size="17">13,241</text>
 <text x="28" y="565" font-size="16">07  presenton/presenton</text>
 <rect x="395" y="545" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="545" width="68.3" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="566" font-size="17">12,101</text>
+<rect x="395" y="545" width="68.1" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="566" font-size="17">12,114</text>
 <text x="28" y="635" font-size="16">08  pipipi-pikachu/PPTist</text>
 <rect x="395" y="615" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="615" width="53.8" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="636" font-size="17">9,523</text>
+<rect x="395" y="615" width="53.6" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="636" font-size="17">9,528</text>
 <text x="28" y="705" font-size="16">09  icip-cas/PPTAgent</text>
 <rect x="395" y="685" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="685" width="29.9" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="706" font-size="17">5,288</text>
+<rect x="395" y="685" width="29.8" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="706" font-size="17">5,293</text>
 </g></svg>
