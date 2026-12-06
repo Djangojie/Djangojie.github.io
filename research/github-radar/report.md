@@ -1,27 +1,27 @@
-# GitHub 项目与 Skills 雷达 · 2026-12-04
+# GitHub 项目与 Skills 雷达 · 2026-12-06
 
-采集时间：2026-12-04T09:05:12+08:00。已核对说明，未安装或运行。
+采集时间：2026-12-06T08:56:51+08:00。已核对说明，未安装或运行。
 
 ## 精选仓库累计 Star 排名
 
 | 排名 | 仓库 | Star | 做了什么 |
 | --- | --- | ---: | --- |
-| 1 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 268,097 | 带记忆、工具调用和技能机制的通用 Agent。 |
-| 2 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 213,040 | 把不同应用串成流程的可视化自动化平台，支持 AI 步骤和代码。 |
-| 3 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 199,677 | 将 PDF、PPT、Word、Excel 等材料转换为便于检索和分析的 Markdown。 |
-| 4 | [langgenius/dify](https://github.com/langgenius/dify) | 162,381 | 搭建 AI 应用、知识库检索和 Agent 工作流的平台。 |
-| 5 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 146,777 | 汇集 AI Agent、技能与检索增强应用的示例代码。 |
-| 6 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,860 | 手绘风格白板，可画流程图、概念图并导出 PNG、SVG 或可继续编辑的文件。 |
-| 7 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | 122,705 | 让 AI 通过代码操作浏览器，完成网页上的多步任务。 |
-| 8 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 81,691 | 面向初学者的 AI Agent 课程与代码示例。 |
-| 9 | [astral-sh/ruff](https://github.com/astral-sh/ruff) | 51,771 | 检查 Python 代码中的常见问题并统一排版，规则可写入 pyproject.toml。 |
-| 10 | [streamlit/streamlit](https://github.com/streamlit/streamlit) | 46,622 | 用 Python 脚本制作交互数据网页，可组合图表、输入控件和分析结果。 |
-| 11 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 45,787 | 编排带状态的 Agent 流程，支持持久化、失败恢复和人工介入。 |
-| 12 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38,186 | 记录 Agent 的模型调用与执行轨迹，支持成本观察、数据集实验和评测。 |
-| 13 | [louis-e/arnis](https://github.com/louis-e/arnis) | 18,993 | 用 OpenStreetMap 和高程数据生成 Minecraft 世界，重建街道、建筑与地形。 |
-| 14 | [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | 14,865 | Python 测试框架，支持用简单断言编写测试，并复用测试准备步骤。 |
-| 15 | [Quarto-dev/quarto-cli](https://github.com/Quarto-dev/quarto-cli) | 6,240 | 基于 Pandoc 的技术出版工具，可将 Markdown 与代码、分析结果一起发布成文档、网站或书籍。 |
-| 16 | [marp-team/marp-cli](https://github.com/marp-team/marp-cli) | 3,961 | 将 Markdown 课件转为网页、PDF 或 PowerPoint。 |
+| 1 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 268,561 | 带记忆、工具调用和技能机制的通用 Agent。 |
+| 2 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 213,205 | 把不同应用串成流程的可视化自动化平台，支持 AI 步骤和代码。 |
+| 3 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 199,942 | 将 PDF、PPT、Word、Excel 等材料转换为便于检索和分析的 Markdown。 |
+| 4 | [langgenius/dify](https://github.com/langgenius/dify) | 162,476 | 搭建 AI 应用、知识库检索和 Agent 工作流的平台。 |
+| 5 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 146,992 | 汇集 AI Agent、技能与检索增强应用的示例代码。 |
+| 6 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 136,955 | 手绘风格白板，可画流程图、概念图并导出 PNG、SVG 或可继续编辑的文件。 |
+| 7 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | 122,832 | 让 AI 通过代码操作浏览器，完成网页上的多步任务。 |
+| 8 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 81,917 | 面向初学者的 AI Agent 课程与代码示例。 |
+| 9 | [astral-sh/ruff](https://github.com/astral-sh/ruff) | 51,847 | 检查 Python 代码中的常见问题并统一排版，规则可写入 pyproject.toml。 |
+| 10 | [streamlit/streamlit](https://github.com/streamlit/streamlit) | 46,647 | 用 Python 脚本制作交互数据网页，可组合图表、输入控件和分析结果。 |
+| 11 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 45,887 | 编排带状态的 Agent 流程，支持持久化、失败恢复和人工介入。 |
+| 12 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38,247 | 记录 Agent 的模型调用与执行轨迹，支持成本观察、数据集实验和评测。 |
+| 13 | [louis-e/arnis](https://github.com/louis-e/arnis) | 19,015 | 用 OpenStreetMap 和高程数据生成 Minecraft 世界，重建街道、建筑与地形。 |
+| 14 | [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | 14,901 | Python 测试框架，支持用简单断言编写测试，并复用测试准备步骤。 |
+| 15 | [Quarto-dev/quarto-cli](https://github.com/Quarto-dev/quarto-cli) | 6,246 | 基于 Pandoc 的技术出版工具，可将 Markdown 与代码、分析结果一起发布成文档、网站或书籍。 |
+| 16 | [marp-team/marp-cli](https://github.com/marp-team/marp-cli) | 3,963 | 将 Markdown 课件转为网页、PDF 或 PowerPoint。 |
 | 17 | [langchain-ai/openevals](https://github.com/langchain-ai/openevals) | 1,263 | 为 LLM 应用提供可复用的评估器，支持 Python 和 TypeScript。 |
 
 ## Skills 推荐顺序
@@ -50,6 +50,6 @@
 
 仅统计技能所在仓库的 Star，不视为单个 Skill 的 Star
 
-两期累计关注数快照相隔约 24.0 小时，上期为 2026-12-03T09:03:59+08:00。本轮未采用每日趋势榜数据。
+两期累计关注数快照相隔约 47.9 小时，上期为 2026-12-04T09:05:12+08:00。本轮未采用每日趋势榜数据。
 
-本轮重读评审意见处理、文档协作与系统排错三项技能。刷新已收录项目元数据。其余功能沿用此前核对结果，未安装或运行推荐项。
+本轮重读实验笔记本与网页设计技能，以及 Jane Street 技能目录。刷新已收录项目元数据。其余功能沿用此前核对结果，未安装或运行推荐项。
