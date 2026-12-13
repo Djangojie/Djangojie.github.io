@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-12T14:30:31+08:00",
+  "checked_at": "2026-12-13T09:03:02+08:00",
   "scope": "AI Agent、开发效率、自动化与学习；精选样本，不是 GitHub 全站榜单",
   "methodology": {
     "repository_rank": "所选样本按 GitHub REST API 累计 stargazers_count 降序",
     "skill_rank": "按排错、验证、开源协作、实验与展示用途人工推荐；不是客观质量排行",
     "skill_popularity": "仅统计技能所在仓库的 Star，不视为单个 Skill 的 Star",
-    "trend_limit": "两期累计关注数快照相隔约 27.0 小时，上期为 2026-12-11T11:28:52+08:00。本轮未采用每日趋势榜数据。",
-    "validation": "本轮核对两项社区候选与两家官方技能来源。新增像素游戏技能；其余功能沿用此前核对结果，未安装或运行推荐项。"
+    "trend_limit": "两期累计关注数快照相隔约 18.5 小时，上期为 2026-12-12T14:30:31+08:00。本轮未采用每日趋势榜数据。",
+    "validation": "本轮重读 OpenAI 旧来源说明、Anthropic 网页设计技能与 Jane Street 技能目录。刷新已收录项目元数据。其余功能沿用此前核对结果，未安装或运行推荐项。"
   },
   "repositories": [
     {
       "repo": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 270762,
-      "pushed_at": "2026-12-12T06:25:23Z",
+      "stars": 271140,
+      "pushed_at": "2026-12-13T01:01:25Z",
       "archived": false,
       "license": "MIT",
       "metadata_url": "https://api.github.com/repos/NousResearch/hermes-agent",
@@ -27,8 +27,8 @@
     {
       "repo": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
-      "stars": 213894,
-      "pushed_at": "2026-12-12T02:49:11Z",
+      "stars": 213963,
+      "pushed_at": "2026-12-13T01:00:23Z",
       "archived": false,
       "license": "NOASSERTION",
       "metadata_url": "https://api.github.com/repos/n8n-io/n8n",
@@ -41,7 +41,7 @@
     {
       "repo": "microsoft/markitdown",
       "url": "https://github.com/microsoft/markitdown",
-      "stars": 201053,
+      "stars": 201259,
       "pushed_at": "2026-12-03T04:59:30Z",
       "archived": false,
       "license": "MIT",
@@ -55,8 +55,8 @@
     {
       "repo": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "stars": 162878,
-      "pushed_at": "2026-12-12T06:02:01Z",
+      "stars": 162924,
+      "pushed_at": "2026-12-12T23:11:30Z",
       "archived": false,
       "license": "NOASSERTION",
       "metadata_url": "https://api.github.com/repos/langgenius/dify",
@@ -69,7 +69,7 @@
     {
       "repo": "Shubhamsaboo/awesome-llm-apps",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-      "stars": 147671,
+      "stars": 147828,
       "pushed_at": "2026-12-11T20:29:35Z",
       "archived": false,
       "license": "Apache-2.0",
@@ -83,8 +83,8 @@
     {
       "repo": "excalidraw/excalidraw",
       "url": "https://github.com/excalidraw/excalidraw",
-      "stars": 137288,
-      "pushed_at": "2026-12-11T22:46:04Z",
+      "stars": 137323,
+      "pushed_at": "2026-12-12T19:31:04Z",
       "archived": false,
       "license": "MIT",
       "metadata_url": "https://api.github.com/repos/excalidraw/excalidraw",
@@ -97,7 +97,7 @@
     {
       "repo": "browser-use/browser-use",
       "url": "https://github.com/browser-use/browser-use",
-      "stars": 123274,
+      "stars": 123325,
       "pushed_at": "2026-12-12T03:48:42Z",
       "archived": false,
       "license": "MIT",
@@ -111,8 +111,8 @@
     {
       "repo": "microsoft/ai-agents-for-beginners",
       "url": "https://github.com/microsoft/ai-agents-for-beginners",
-      "stars": 82880,
-      "pushed_at": "2026-12-11T11:35:35Z",
+      "stars": 82999,
+      "pushed_at": "2026-12-13T01:00:35Z",
       "archived": false,
       "license": "MIT",
       "metadata_url": "https://api.github.com/repos/microsoft/ai-agents-for-beginners",
@@ -125,8 +125,8 @@
     {
       "repo": "astral-sh/ruff",
       "url": "https://github.com/astral-sh/ruff",
-      "stars": 51924,
-      "pushed_at": "2026-12-12T03:47:27Z",
+      "stars": 51938,
+      "pushed_at": "2026-12-12T21:59:52Z",
       "archived": false,
       "license": "MIT",
       "metadata_url": "https://api.github.com/repos/astral-sh/ruff",
@@ -139,8 +139,8 @@
     {
       "repo": "streamlit/streamlit",
       "url": "https://github.com/streamlit/streamlit",
-      "stars": 46733,
-      "pushed_at": "2026-12-12T04:36:49Z",
+      "stars": 46743,
+      "pushed_at": "2026-12-12T10:03:21Z",
       "archived": false,
       "license": "Apache-2.0",
       "metadata_url": "https://api.github.com/repos/streamlit/streamlit",
@@ -153,8 +153,8 @@
     {
       "repo": "langchain-ai/langgraph",
       "url": "https://github.com/langchain-ai/langgraph",
-      "stars": 46212,
-      "pushed_at": "2026-12-12T02:02:04Z",
+      "stars": 46241,
+      "pushed_at": "2026-12-13T00:37:50Z",
       "archived": false,
       "license": "MIT",
       "metadata_url": "https://api.github.com/repos/langchain-ai/langgraph",
@@ -167,8 +167,8 @@
     {
       "repo": "langfuse/langfuse",
       "url": "https://github.com/langfuse/langfuse",
-      "stars": 38516,
-      "pushed_at": "2026-12-12T02:37:21Z",
+      "stars": 38528,
+      "pushed_at": "2026-12-12T11:55:30Z",
       "archived": false,
       "license": "MIT，ee 目录除外",
       "metadata_url": "https://api.github.com/repos/langfuse/langfuse",
@@ -181,8 +181,8 @@
     {
       "repo": "louis-e/arnis",
       "url": "https://github.com/louis-e/arnis",
-      "stars": 19054,
-      "pushed_at": "2026-12-10T00:06:30Z",
+      "stars": 19057,
+      "pushed_at": "2026-12-13T01:00:51Z",
       "archived": false,
       "license": "Apache-2.0",
       "metadata_url": "https://api.github.com/repos/louis-e/arnis",
@@ -195,8 +195,8 @@
     {
       "repo": "pytest-dev/pytest",
       "url": "https://github.com/pytest-dev/pytest",
-      "stars": 14947,
-      "pushed_at": "2026-12-12T03:02:06Z",
+      "stars": 14952,
+      "pushed_at": "2026-12-13T00:31:07Z",
       "archived": false,
       "license": "MIT",
       "metadata_url": "https://api.github.com/repos/pytest-dev/pytest",
@@ -209,7 +209,7 @@
     {
       "repo": "Quarto-dev/quarto-cli",
       "url": "https://github.com/Quarto-dev/quarto-cli",
-      "stars": 6267,
+      "stars": 6268,
       "pushed_at": "2026-12-11T16:48:23Z",
       "archived": false,
       "license": "MIT",
@@ -238,7 +238,7 @@
       "repo": "langchain-ai/openevals",
       "url": "https://github.com/langchain-ai/openevals",
       "stars": 1269,
-      "pushed_at": "2026-12-09T06:57:40Z",
+      "pushed_at": "2026-12-12T19:13:44Z",
       "archived": false,
       "license": "MIT",
       "metadata_url": "https://api.github.com/repos/langchain-ai/openevals",
@@ -253,71 +253,71 @@
     {
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "stars": 336542,
+      "stars": 336888,
       "pushed_at": "2026-12-12T00:33:23Z",
       "metadata_url": "https://api.github.com/repos/obra/superpowers"
     },
     {
       "repo": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 207174,
+      "stars": 207441,
       "pushed_at": "2026-12-04T17:29:03Z",
       "metadata_url": "https://api.github.com/repos/anthropics/skills"
     },
     {
       "repo": "vercel-labs/agent-skills",
       "url": "https://github.com/vercel-labs/agent-skills",
-      "stars": 35825,
+      "stars": 35859,
       "pushed_at": "2026-12-11T12:34:38Z",
       "metadata_url": "https://api.github.com/repos/vercel-labs/agent-skills"
     },
     {
       "repo": "alchaincyf/huashu-design",
       "url": "https://github.com/alchaincyf/huashu-design",
-      "stars": 32137,
+      "stars": 32167,
       "pushed_at": "2026-12-10T21:48:38Z",
       "metadata_url": "https://api.github.com/repos/alchaincyf/huashu-design"
     },
     {
       "repo": "openai/skills",
       "url": "https://github.com/openai/skills",
-      "stars": 29455,
+      "stars": 29493,
       "pushed_at": "2026-10-28T17:31:41Z",
       "metadata_url": "https://api.github.com/repos/openai/skills"
     },
     {
       "repo": "janestreet/agent_skills",
       "url": "https://github.com/janestreet/agent_skills",
-      "stars": 18396,
+      "stars": 18510,
       "pushed_at": "2026-11-30T15:10:47Z",
       "metadata_url": "https://api.github.com/repos/janestreet/agent_skills"
     },
     {
       "repo": "openai/plugins",
       "url": "https://github.com/openai/plugins",
-      "stars": 8637,
+      "stars": 8663,
       "pushed_at": "2026-12-10T22:55:24Z",
       "metadata_url": "https://api.github.com/repos/openai/plugins"
     },
     {
       "repo": "xikhar/papercraft",
       "url": "https://github.com/xikhar/papercraft",
-      "stars": 4445,
+      "stars": 4498,
       "pushed_at": "2026-11-28T00:04:30Z",
       "metadata_url": "https://api.github.com/repos/xikhar/papercraft"
     },
     {
       "repo": "xikhar/pixelcore",
       "url": "https://github.com/xikhar/pixelcore",
-      "stars": 2606,
+      "stars": 2695,
       "pushed_at": "2026-12-05T21:00:14Z",
       "metadata_url": "https://api.github.com/repos/xikhar/pixelcore"
     },
     {
       "repo": "Aaryan1524/Visualize",
       "url": "https://github.com/Aaryan1524/Visualize",
-      "stars": 1779,
-      "pushed_at": "2026-12-10T05:16:27Z",
+      "stars": 1864,
+      "pushed_at": "2026-12-12T20:36:34Z",
       "metadata_url": "https://api.github.com/repos/Aaryan1524/Visualize"
     },
     {
