@@ -1,49 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 937" role="img" aria-labelledby="title desc">
-<title id="title">Skills 来源仓库 · 热度排名</title><desc id="desc">2026-12-16 / 仓库 Star 不代表单个 Skill 的热度或质量。obra/superpowers: 338,566 Stars；anthropics/skills: 208,453 Stars；vercel-labs/agent-skills: 35,980 Stars；alchaincyf/huashu-design: 32,349 Stars；openai/skills: 30,244 Stars；janestreet/agent_skills: 19,159 Stars；openai/plugins: 9,242 Stars；xikhar/papercraft: 4,716 Stars；xikhar/pixelcore: 3,046 Stars；Aaryan1524/Visualize: 2,094 Stars；presenton/skills: 10 Stars</desc>
+<title id="title">Skills 来源仓库 · 热度排名</title><desc id="desc">2026-12-17 / 仓库 Star 不代表单个 Skill 的热度或质量。obra/superpowers: 339,216 Stars；anthropics/skills: 208,751 Stars；vercel-labs/agent-skills: 36,013 Stars；alchaincyf/huashu-design: 32,414 Stars；openai/skills: 30,372 Stars；janestreet/agent_skills: 19,520 Stars；openai/plugins: 10,110 Stars；xikhar/papercraft: 4,772 Stars；xikhar/pixelcore: 3,096 Stars；Aaryan1524/Visualize: 2,154 Stars；presenton/skills: 10 Stars</desc>
 <rect width="100%" height="100%" rx="20" fill="#f5f3ed"/>
 <g font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif" fill="#152d35">
 <text x="28" y="42" font-size="25" font-weight="700">Skills 来源仓库 · 热度排名</text>
-<text x="28" y="72" font-size="15" fill="#52676d">2026-12-16 / 仓库 Star 不代表单个 Skill 的热度或质量</text>
+<text x="28" y="72" font-size="15" fill="#52676d">2026-12-17 / 仓库 Star 不代表单个 Skill 的热度或质量</text>
 <text x="28" y="145" font-size="16">01  obra/superpowers</text>
 <rect x="395" y="125" width="460" height="30" rx="5" fill="#e0e5df"/>
 <rect x="395" y="125" width="460.0" height="30" rx="5" fill="#1c6970"/>
-<text x="875" y="146" font-size="17">338,566</text>
+<text x="875" y="146" font-size="17">339,216</text>
 <text x="28" y="215" font-size="16">02  anthropics/skills</text>
 <rect x="395" y="195" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="195" width="283.2" height="30" rx="5" fill="#40858a"/>
-<text x="875" y="216" font-size="17">208,453</text>
+<rect x="395" y="195" width="283.1" height="30" rx="5" fill="#40858a"/>
+<text x="875" y="216" font-size="17">208,751</text>
 <text x="28" y="285" font-size="16">03  vercel-labs/agent-skills</text>
 <rect x="395" y="265" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="265" width="48.9" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="286" font-size="17">35,980</text>
+<rect x="395" y="265" width="48.8" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="286" font-size="17">36,013</text>
 <text x="28" y="355" font-size="16">04  alchaincyf/huashu-design</text>
 <rect x="395" y="335" width="460" height="30" rx="5" fill="#e0e5df"/>
 <rect x="395" y="335" width="44.0" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="356" font-size="17">32,349</text>
+<text x="875" y="356" font-size="17">32,414</text>
 <text x="28" y="425" font-size="16">05  openai/skills</text>
 <rect x="395" y="405" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="405" width="41.1" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="426" font-size="17">30,244</text>
+<rect x="395" y="405" width="41.2" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="426" font-size="17">30,372</text>
 <text x="28" y="495" font-size="16">06  janestreet/agent_skills</text>
 <rect x="395" y="475" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="475" width="26.0" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="496" font-size="17">19,159</text>
+<rect x="395" y="475" width="26.5" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="496" font-size="17">19,520</text>
 <text x="28" y="565" font-size="16">07  openai/plugins</text>
 <rect x="395" y="545" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="545" width="12.6" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="566" font-size="17">9,242</text>
+<rect x="395" y="545" width="13.7" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="566" font-size="17">10,110</text>
 <text x="28" y="635" font-size="16">08  xikhar/papercraft</text>
 <rect x="395" y="615" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="615" width="6.4" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="636" font-size="17">4,716</text>
+<rect x="395" y="615" width="6.5" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="636" font-size="17">4,772</text>
 <text x="28" y="705" font-size="16">09  xikhar/pixelcore</text>
 <rect x="395" y="685" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="685" width="4.1" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="706" font-size="17">3,046</text>
+<rect x="395" y="685" width="4.2" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="706" font-size="17">3,096</text>
 <text x="28" y="775" font-size="16">10  Aaryan1524/Visualize</text>
 <rect x="395" y="755" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="755" width="2.8" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="776" font-size="17">2,094</text>
+<rect x="395" y="755" width="2.9" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="776" font-size="17">2,154</text>
 <text x="28" y="845" font-size="16">11  presenton/skills</text>
 <rect x="395" y="825" width="460" height="30" rx="5" fill="#e0e5df"/>
 <rect x="395" y="825" width="0.0" height="30" rx="5" fill="#639da0"/>
