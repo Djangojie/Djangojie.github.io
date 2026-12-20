@@ -1,27 +1,27 @@
-# GitHub 项目与 Skills 雷达 · 2026-12-19
+# GitHub 项目与 Skills 雷达 · 2026-12-20
 
-采集时间：2026-12-19T13:21:17+08:00。已核对说明，未安装或运行。
+采集时间：2026-12-20T09:12:56+08:00。已核对说明，未安装或运行。
 
 ## 精选仓库累计 Star 排名
 
 | 排名 | 仓库 | Star | 做了什么 |
 | --- | --- | ---: | --- |
-| 1 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 274,331 | 带记忆、工具调用和技能机制的通用 Agent。 |
-| 2 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 214,618 | 把不同应用串成流程的可视化自动化平台，支持 AI 步骤和代码。 |
-| 3 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 202,669 | 将 PDF、PPT、Word、Excel 等材料转换为便于检索和分析的 Markdown。 |
-| 4 | [langgenius/dify](https://github.com/langgenius/dify) | 163,311 | 搭建 AI 应用、知识库检索和 Agent 工作流的平台。 |
-| 5 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 148,526 | 汇集 AI Agent、技能与检索增强应用的示例代码。 |
-| 6 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 137,658 | 手绘风格白板，可画流程图、概念图并导出 PNG、SVG 或可继续编辑的文件。 |
-| 7 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | 123,866 | 让 AI 通过代码操作浏览器，完成网页上的多步任务。 |
-| 8 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 83,516 | 面向初学者的 AI Agent 课程与代码示例。 |
-| 9 | [astral-sh/ruff](https://github.com/astral-sh/ruff) | 52,027 | 检查 Python 代码中的常见问题并统一排版，规则可写入 pyproject.toml。 |
-| 10 | [streamlit/streamlit](https://github.com/streamlit/streamlit) | 46,823 | 用 Python 脚本制作交互数据网页，可组合图表、输入控件和分析结果。 |
-| 11 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 46,500 | 编排带状态的 Agent 流程，支持持久化、失败恢复和人工介入。 |
-| 12 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38,809 | 记录 Agent 的模型调用与执行轨迹，支持成本观察、数据集实验和评测。 |
-| 13 | [louis-e/arnis](https://github.com/louis-e/arnis) | 19,094 | 用 OpenStreetMap 和高程数据生成 Minecraft 世界，重建街道、建筑与地形。 |
-| 14 | [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | 14,914 | Python 测试框架，支持用简单断言编写测试，并复用测试准备步骤。 |
+| 1 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 274,599 | 带记忆、工具调用和技能机制的通用 Agent。 |
+| 2 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 214,697 | 把不同应用串成流程的可视化自动化平台，支持 AI 步骤和代码。 |
+| 3 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 202,897 | 将 PDF、PPT、Word、Excel 等材料转换为便于检索和分析的 Markdown。 |
+| 4 | [langgenius/dify](https://github.com/langgenius/dify) | 163,356 | 搭建 AI 应用、知识库检索和 Agent 工作流的平台。 |
+| 5 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 148,587 | 汇集 AI Agent、技能与检索增强应用的示例代码。 |
+| 6 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 137,689 | 手绘风格白板，可画流程图、概念图并导出 PNG、SVG 或可继续编辑的文件。 |
+| 7 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | 123,929 | 让 AI 通过代码操作浏览器，完成网页上的多步任务。 |
+| 8 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 83,573 | 面向初学者的 AI Agent 课程与代码示例。 |
+| 9 | [astral-sh/ruff](https://github.com/astral-sh/ruff) | 52,058 | 检查 Python 代码中的常见问题并统一排版，规则可写入 pyproject.toml。 |
+| 10 | [streamlit/streamlit](https://github.com/streamlit/streamlit) | 46,840 | 用 Python 脚本制作交互数据网页，可组合图表、输入控件和分析结果。 |
+| 11 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 46,525 | 编排带状态的 Agent 流程，支持持久化、失败恢复和人工介入。 |
+| 12 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38,838 | 记录 Agent 的模型调用与执行轨迹，支持成本观察、数据集实验和评测。 |
+| 13 | [louis-e/arnis](https://github.com/louis-e/arnis) | 19,097 | 用 OpenStreetMap 和高程数据生成 Minecraft 世界，重建街道、建筑与地形。 |
+| 14 | [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | 14,934 | Python 测试框架，支持用简单断言编写测试，并复用测试准备步骤。 |
 | 15 | [Quarto-dev/quarto-cli](https://github.com/Quarto-dev/quarto-cli) | 6,284 | 基于 Pandoc 的技术出版工具，可将 Markdown 与代码、分析结果一起发布成文档、网站或书籍。 |
-| 16 | [marp-team/marp-cli](https://github.com/marp-team/marp-cli) | 3,972 | 将 Markdown 课件转为网页、PDF 或 PowerPoint。 |
+| 16 | [marp-team/marp-cli](https://github.com/marp-team/marp-cli) | 3,973 | 将 Markdown 课件转为网页、PDF 或 PowerPoint。 |
 | 17 | [langchain-ai/openevals](https://github.com/langchain-ai/openevals) | 1,271 | 为 LLM 应用提供可复用的评估器，支持 Python 和 TypeScript。 |
 
 ## Skills 推荐顺序
@@ -43,6 +43,7 @@
 | 13 | [papercraft](https://github.com/xikhar/papercraft/blob/main/skills/papercraft/SKILL.md) | 指导用浏览器代码制作立体纸艺风格的小游戏、互动场景、网页与动画，可导出静帧和视频。 | MIT。模板使用现代浏览器与 three.js CDN；脚本需 Python、numpy 和 Pillow，录制还需 Playwright/Chrome，视频需 ffmpeg。图像生成可选，模型或生图服务可能收费。不生成实体折纸教程或可打印纸模；其他引擎的移植说明未实测。 |
 | 14 | [visualize-studio](https://github.com/Aaryan1524/Visualize/blob/main/SKILL.md) | 把机器结构或算法过程做成可交互的讲解网页，支持分步演示与语音。 | MIT。需 Node.js 24+ 与 Chrome/Chromium，首次语音合成需下载约 90 MB 模型。流程要求建模测试及两路独立审阅，耗时和模型费用待测。偏桌面端；不能将动画或自动审阅视为物理正确性证明。与其他同名技能需区分来源。 |
 | 15 | [pixelcore](https://github.com/xikhar/pixelcore/blob/main/skills/pixelcore/SKILL.md) | 用代码制作有灯光和分层效果的像素游戏、动画、角色与界面，可打包成单文件网页。 | MIT。浏览器需支持 WebGL2；脚本需 Node.js 22+ 与 Chrome/Chromium，视频和动图导出需 ffmpeg。不依赖生图服务，模型调用可能收费。技能默认规划静帧约 45 分钟、小型游戏或动画约 90 分钟，实际耗时未测；这些是流程预算，不是效果承诺。 |
+| 16 | [blender-anything](https://github.com/TiElixir/blender-anything/blob/main/skills/blender-anything/SKILL.md) | 从手机视频重建可编辑的三维场景，匹配拍摄路线和灯光，并标明测量、估计与猜测。 | MIT。需 Blender 5、Python 3.10+、ffmpeg，以及 numpy、scipy、Pillow。建议提供一个已知尺寸。模型会看到所选视频帧，服务费用与隐私条款需另查。作者仅试过 Claude Code；Codex 适配未验证。细致场景可能耗时一小时以上。树木、水面、镜面和未拍到部分有明显限制，作者精度数据不代表本次实测。 |
 
 ## 排名说明
 
@@ -52,6 +53,6 @@
 
 仅统计技能所在仓库的 Star，不视为单个 Skill 的 Star
 
-两期累计关注数快照相隔约 27.8 小时，上期为 2026-12-18T09:31:24+08:00。本轮未采用每日趋势榜数据。
+两期累计关注数快照相隔约 19.9 小时，上期为 2026-12-19T13:21:17+08:00。本轮未采用每日趋势榜数据。
 
-本轮重读两家官方来源说明与 Jane Street 技能目录。刷新已收录项目元数据。其余功能沿用此前核对结果，未安装或运行推荐项。
+本轮核对视频三维重建技能与两家官方来源。新增三维重建流程推荐。其余功能沿用此前核对结果，未安装或运行推荐项。
