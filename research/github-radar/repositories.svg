@@ -1,69 +1,69 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1357" role="img" aria-labelledby="title desc">
-<title id="title">热门仓库 · 累计 Star 排名</title><desc id="desc">2026-12-22 / 精选样本 / 线性刻度，起点为 0。NousResearch/hermes-agent: 275,222 Stars；n8n-io/n8n: 214,889 Stars；microsoft/markitdown: 203,383 Stars；langgenius/dify: 163,482 Stars；Shubhamsaboo/awesome-llm-apps: 148,811 Stars；excalidraw/excalidraw: 137,805 Stars；browser-use/browser-use: 124,068 Stars；microsoft/ai-agents-for-beginners: 83,805 Stars；astral-sh/ruff: 52,101 Stars；streamlit/streamlit: 46,871 Stars；langchain-ai/langgraph: 46,613 Stars；langfuse/langfuse: 38,892 Stars；louis-e/arnis: 19,119 Stars；pytest-dev/pytest: 14,972 Stars；Quarto-dev/quarto-cli: 6,291 Stars；marp-team/marp-cli: 3,976 Stars；langchain-ai/openevals: 1,272 Stars</desc>
+<title id="title">热门仓库 · 累计 Star 排名</title><desc id="desc">2026-12-23 / 精选样本 / 线性刻度，起点为 0。NousResearch/hermes-agent: 275,546 Stars；n8n-io/n8n: 215,009 Stars；microsoft/markitdown: 203,761 Stars；langgenius/dify: 163,562 Stars；Shubhamsaboo/awesome-llm-apps: 148,955 Stars；excalidraw/excalidraw: 137,894 Stars；browser-use/browser-use: 124,143 Stars；microsoft/ai-agents-for-beginners: 83,935 Stars；astral-sh/ruff: 52,143 Stars；streamlit/streamlit: 46,919 Stars；langchain-ai/langgraph: 46,669 Stars；langfuse/langfuse: 38,953 Stars；louis-e/arnis: 19,134 Stars；pytest-dev/pytest: 15,008 Stars；Quarto-dev/quarto-cli: 6,296 Stars；marp-team/marp-cli: 3,976 Stars；langchain-ai/openevals: 1,273 Stars</desc>
 <rect width="100%" height="100%" rx="20" fill="#f5f3ed"/>
 <g font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif" fill="#152d35">
 <text x="28" y="42" font-size="25" font-weight="700">热门仓库 · 累计 Star 排名</text>
-<text x="28" y="72" font-size="15" fill="#52676d">2026-12-22 / 精选样本 / 线性刻度，起点为 0</text>
+<text x="28" y="72" font-size="15" fill="#52676d">2026-12-23 / 精选样本 / 线性刻度，起点为 0</text>
 <text x="28" y="145" font-size="16">01  NousResearch/hermes-agent</text>
 <rect x="395" y="125" width="460" height="30" rx="5" fill="#e0e5df"/>
 <rect x="395" y="125" width="460.0" height="30" rx="5" fill="#1c6970"/>
-<text x="875" y="146" font-size="17">275,222</text>
+<text x="875" y="146" font-size="17">275,546</text>
 <text x="28" y="215" font-size="16">02  n8n-io/n8n</text>
 <rect x="395" y="195" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="195" width="359.2" height="30" rx="5" fill="#40858a"/>
-<text x="875" y="216" font-size="17">214,889</text>
+<rect x="395" y="195" width="358.9" height="30" rx="5" fill="#40858a"/>
+<text x="875" y="216" font-size="17">215,009</text>
 <text x="28" y="285" font-size="16">03  microsoft/markitdown</text>
 <rect x="395" y="265" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="265" width="339.9" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="286" font-size="17">203,383</text>
+<rect x="395" y="265" width="340.2" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="286" font-size="17">203,761</text>
 <text x="28" y="355" font-size="16">04  langgenius/dify</text>
 <rect x="395" y="335" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="335" width="273.2" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="356" font-size="17">163,482</text>
+<rect x="395" y="335" width="273.1" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="356" font-size="17">163,562</text>
 <text x="28" y="425" font-size="16">05  Shubhamsaboo/awesome-llm-apps</text>
 <rect x="395" y="405" width="460" height="30" rx="5" fill="#e0e5df"/>
 <rect x="395" y="405" width="248.7" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="426" font-size="17">148,811</text>
+<text x="875" y="426" font-size="17">148,955</text>
 <text x="28" y="495" font-size="16">06  excalidraw/excalidraw</text>
 <rect x="395" y="475" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="475" width="230.3" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="496" font-size="17">137,805</text>
+<rect x="395" y="475" width="230.2" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="496" font-size="17">137,894</text>
 <text x="28" y="565" font-size="16">07  browser-use/browser-use</text>
 <rect x="395" y="545" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="545" width="207.4" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="566" font-size="17">124,068</text>
+<rect x="395" y="545" width="207.2" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="566" font-size="17">124,143</text>
 <text x="28" y="635" font-size="16">08  microsoft/ai-agents-for-beginners</text>
 <rect x="395" y="615" width="460" height="30" rx="5" fill="#e0e5df"/>
 <rect x="395" y="615" width="140.1" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="636" font-size="17">83,805</text>
+<text x="875" y="636" font-size="17">83,935</text>
 <text x="28" y="705" font-size="16">09  astral-sh/ruff</text>
 <rect x="395" y="685" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="685" width="87.1" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="706" font-size="17">52,101</text>
+<rect x="395" y="685" width="87.0" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="706" font-size="17">52,143</text>
 <text x="28" y="775" font-size="16">10  streamlit/streamlit</text>
 <rect x="395" y="755" width="460" height="30" rx="5" fill="#e0e5df"/>
 <rect x="395" y="755" width="78.3" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="776" font-size="17">46,871</text>
+<text x="875" y="776" font-size="17">46,919</text>
 <text x="28" y="845" font-size="16">11  langchain-ai/langgraph</text>
 <rect x="395" y="825" width="460" height="30" rx="5" fill="#e0e5df"/>
 <rect x="395" y="825" width="77.9" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="846" font-size="17">46,613</text>
+<text x="875" y="846" font-size="17">46,669</text>
 <text x="28" y="915" font-size="16">12  langfuse/langfuse</text>
 <rect x="395" y="895" width="460" height="30" rx="5" fill="#e0e5df"/>
 <rect x="395" y="895" width="65.0" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="916" font-size="17">38,892</text>
+<text x="875" y="916" font-size="17">38,953</text>
 <text x="28" y="985" font-size="16">13  louis-e/arnis</text>
 <rect x="395" y="965" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="965" width="32.0" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="986" font-size="17">19,119</text>
+<rect x="395" y="965" width="31.9" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="986" font-size="17">19,134</text>
 <text x="28" y="1055" font-size="16">14  pytest-dev/pytest</text>
 <rect x="395" y="1035" width="460" height="30" rx="5" fill="#e0e5df"/>
-<rect x="395" y="1035" width="25.0" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="1056" font-size="17">14,972</text>
+<rect x="395" y="1035" width="25.1" height="30" rx="5" fill="#639da0"/>
+<text x="875" y="1056" font-size="17">15,008</text>
 <text x="28" y="1125" font-size="16">15  Quarto-dev/quarto-cli</text>
 <rect x="395" y="1105" width="460" height="30" rx="5" fill="#e0e5df"/>
 <rect x="395" y="1105" width="10.5" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="1126" font-size="17">6,291</text>
+<text x="875" y="1126" font-size="17">6,296</text>
 <text x="28" y="1195" font-size="16">16  marp-team/marp-cli</text>
 <rect x="395" y="1175" width="460" height="30" rx="5" fill="#e0e5df"/>
 <rect x="395" y="1175" width="6.6" height="30" rx="5" fill="#639da0"/>
@@ -71,5 +71,5 @@
 <text x="28" y="1265" font-size="16">17  langchain-ai/openevals</text>
 <rect x="395" y="1245" width="460" height="30" rx="5" fill="#e0e5df"/>
 <rect x="395" y="1245" width="2.1" height="30" rx="5" fill="#639da0"/>
-<text x="875" y="1266" font-size="17">1,272</text>
+<text x="875" y="1266" font-size="17">1,273</text>
 </g></svg>
